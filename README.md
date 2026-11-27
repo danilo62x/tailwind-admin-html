@@ -6,8 +6,6 @@
 
 Static admin template built with plain HTML5, vanilla JavaScript (ES2020) and Tailwind CSS v4. There is no JavaScript framework and no runtime build step: the 25 pages at the project root link a precompiled stylesheet (`assets/css/tailwind.css`) plus a few small scripts that inject the layout, keep UI state in localStorage and translate the interface. Each page is a self-contained `.html` file, so the markup can be dropped into any backend (PHP, Rails, Django, .NET, Node).
 
-Live preview: https://template.dev.br/preview/tailwind-admin-html/
-
 ## Pages included
 
 All 25 pages live at the project root.
@@ -136,11 +134,14 @@ The interface text ships in Portuguese and can switch to English or Spanish. `as
 
 ## Related templates
 
-This is the static HTML edition of the Tailwind Admin family, which also exists for Vue 3, React 19 and Angular 19 with the same screens and design. The React edition is free as well: https://github.com/danilo62x/tailwind-admin-react. The full catalog, free and paid, is at https://template.dev.br.
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
-## Support this project
+- React 19: https://github.com/danilo62x/tailwind-admin-react
+- Vue 3: https://github.com/danilo62x/tailwind-admin-vue3
+- Angular 19: https://github.com/danilo62x/tailwind-admin-angular
+- Laravel 11 + Filament v3: https://github.com/danilo62x/tailwind-admin-laravel
 
-This template is free under the MIT license. If it saves you time, you can support development with a donation of any amount at https://template.dev.br/doar?template=tailwind-admin-html.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

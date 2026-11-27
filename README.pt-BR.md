@@ -6,8 +6,6 @@
 
 Template de admin estático feito com HTML5 puro, JavaScript vanilla (ES2020) e Tailwind CSS v4. Não há framework JavaScript nem build em runtime: as 25 páginas na raiz do projeto linkam uma folha de estilos pré-compilada (`assets/css/tailwind.css`) e alguns scripts pequenos que injetam o layout, guardam o estado da UI no localStorage e traduzem a interface. Cada página é um arquivo `.html` independente, então o markup pode ser colado em qualquer backend (PHP, Rails, Django, .NET, Node).
 
-Preview ao vivo: https://template.dev.br/preview/tailwind-admin-html/
-
 ## Páginas incluídas
 
 As 25 páginas ficam na raiz do projeto.
@@ -136,11 +134,14 @@ O texto da interface vem em português e pode alternar para inglês ou espanhol.
 
 ## Templates relacionados
 
-Esta é a edição HTML estática da família Tailwind Admin, que também existe para Vue 3, React 19 e Angular 19 com as mesmas telas e o mesmo design. A edição React também é gratuita: https://github.com/danilo62x/tailwind-admin-react. O catálogo completo, com templates grátis e pagos, está em https://template.dev.br.
+Este template também existe em outras 4 tecnologias, com as mesmas telas e a mesma identidade visual. Todas são gratuitas:
 
-## Apoie o projeto
+- React 19: https://github.com/danilo62x/tailwind-admin-react
+- Vue 3: https://github.com/danilo62x/tailwind-admin-vue3
+- Angular 19: https://github.com/danilo62x/tailwind-admin-angular
+- Laravel 11 + Filament v3: https://github.com/danilo62x/tailwind-admin-laravel
 
-Este template é gratuito sob a licença MIT. Se ele economizou seu tempo, você pode apoiar o desenvolvimento com uma doação de qualquer valor em https://template.dev.br/doar?template=tailwind-admin-html.
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
